@@ -11,3 +11,5 @@
 - Альтернативный фронтенд — https://github.com/dtpstat/dtp-map/tree/mobile
     - [mobile.dtp-stat.ru](https://mobile.dtp-stat.ru)
 - [[Дашборд|dashboard]]
+
+- https://github.com/dtpstat/dtp-stat-infr

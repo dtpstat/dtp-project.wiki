@@ -5,3 +5,4 @@ Welcome to the dtp-wiki wiki!
 - [[Большой беклог Карты ДТП|backlog]]
 - [[Дашборд|dashboard]]
 - [[Статус Карты ДТП и сайтов ГИБДД|status]]
+- [[Схемы ДТП|crash-schemes]]

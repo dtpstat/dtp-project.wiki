@@ -4,3 +4,4 @@ Welcome to the dtp-wiki wiki!
 - [[Макет|mockup]]
 - [[Большой беклог Карты ДТП|backlog]]
 - [[Дашборд|dashboard]]
+- [[Статус Карты ДТП и сайтов ГИБДД|status]]

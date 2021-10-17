@@ -2,4 +2,4 @@
 
 - Редактировать вики удобно через:
     - Веб-интерфейс GitHub
-    - [Obdidian.md](https://obsidian.md)
+    - [Obsidian.md](https://obsidian.md)

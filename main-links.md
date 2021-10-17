@@ -14,3 +14,6 @@
 
 Альтернативный фронтенд
 - https://mobile.dtp-stat.ru
+
+Дашборд
+- [[dashboard]]

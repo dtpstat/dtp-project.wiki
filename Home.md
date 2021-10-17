@@ -1,4 +1,4 @@
-Welcome to the dtp-wiki wiki!
+# Главная страница базы знаний Карты ДТП
 
 - [[Команда|team]]
 - [[Макет|mockup]]

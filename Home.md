@@ -17,3 +17,4 @@
 - [[Дружественные проекты|friendly-projects]]
 - [[Портал статистики ГИБДД|stat.gibdd.ru]]
 - [[Другие аналитические платформы по ДТП (в мире)|world-crash-resources]]
+- [[GitHub Actions|github-actions]]

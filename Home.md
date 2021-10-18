@@ -28,3 +28,4 @@
 - [[Словарик терминов Vision Zero|vision-zero-terms]]
 - [[Модель данных Карты ДТП|data-model]]
 - [[Дорожная карта проекта|roadmap]]
+- [[Milestone (веха) в проекте|milestone]]

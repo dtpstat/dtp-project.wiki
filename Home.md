@@ -17,6 +17,8 @@
 - [[Дружественные проекты|friendly-projects]]
 - [[Портал статистики ГИБДД|stat.gibdd.ru]]
 - [[Другие аналитические платформы по ДТП (в мире)|world-crash-resources]]
+- [[Как писать о ДТП|how-to-write-about-traffic-collisions]]
+
 - [[GitHub Actions|github-actions]]
 - [[Obsidian.md|obsidian-md]]
 - [[Mapbox|mapbox]]

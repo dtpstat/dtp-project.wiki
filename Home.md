@@ -20,6 +20,7 @@
 - [[Как писать о ДТП|how-to-write-about-traffic-collisions]]
 - [[Как сделать перекрёстки безопасными|how-to-make-intersections-safe]]
 - [[Включение и отключение комментирования в карточке ДТП|toogle-commenting-in-crash-card]]
+- [[Бэкапы|backups]]
 
 ### Создать заметки
 

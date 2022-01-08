@@ -1,4 +1,4 @@
-# Дашборд
+# Статистика ДТП в РФ
 
 - Страница на сайте: https://dtp-stat.ru/pages/dashboard
 - [Опубликованный дашборд Metabase](https://metabase.dtp.sh21.cc/public/dashboard/806e4fd3-ffc2-481b-80a3-3c2af3448bae)

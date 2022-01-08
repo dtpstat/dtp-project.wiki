@@ -24,7 +24,3 @@
 
 - [Автомобилизация населения на 2014 год](https://www.nationmaster.com/country-info/stats/Transport/Road/Motor-vehicles-per-1000-people)
 
-
-# См. также
-
-- [[Датасет Карты ДТП|dataset]]

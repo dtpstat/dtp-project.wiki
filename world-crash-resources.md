@@ -1,3 +1,5 @@
 # Другие аналитические платформы по ДТП (в мире)
 
-- https://www.facebook.com/lejvirblis/posts/3058022757595908
+- [Платформы программ по увеличению безопасности дорожного движения и анализу ДТП](https://www.facebook.com/lejvirblis/posts/3058022757595908)
+
+- [Казахстан. Карта ДТП](http://infopublic.pravstat.kz/dtp/dtp-stat/)

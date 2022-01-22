@@ -35,6 +35,9 @@
 - [[Другие аналитические платформы по ДТП (в мире)|world-crash-resources]]
 - [[Как писать о ДТП|how-to-write-about-traffic-collisions]]
 - [[Как сделать перекрёстки безопасными|how-to-make-intersections-safe]]
+- [[Социальный риск|socium-risk]]
+- [[Транспортный риск|transport-risk]]
+
 
 
 ## Инструменты

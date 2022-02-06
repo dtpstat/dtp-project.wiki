@@ -50,8 +50,8 @@
 
 ## Статьи
 
-- [Habr.com 2019-02-04 Карта ДТП](https://habr.com/ru/post/438700/)
-- [Habr.com 2020-10-13 Ноль смертей: как выжить в ДТП](https://habr.com/ru/post/521062/)
+- [Habr.com 2019-02-04. Карта ДТП](https://habr.com/ru/post/438700/)
+- [Habr.com 2020-10-13. Ноль смертей: как выжить в ДТП](https://habr.com/ru/post/521062/)
 - [[ДТП без пострадавших|traffic-crashs-without-casualties]]
 - [[Публикации Алексея Радченко по теме ДТП и транспортной безопасности|alex-radchenko-posts]]
 - [[Публикации Городских Проектов по теме ДТП и транспортной безопасности|city4people-posts]]

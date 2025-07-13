@@ -56,3 +56,4 @@
 - [[Публикации Городских Проектов по теме ДТП и транспортной безопасности|city4people-posts]]
 - [[Vision Zero|vision-zero]]
 - [[Словарик терминов Vision Zero|vision-zero-terms]]
+- [[Анализ ДТП в России на основе открытых данных dtp-stat.ru|jupyter‐notebook]]
